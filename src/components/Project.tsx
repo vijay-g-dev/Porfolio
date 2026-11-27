@@ -2,9 +2,9 @@ import React from "react";
 import gtmImage from '../assets/images/gtm-execution.jpg';
 import telecallingImage from '../assets/images/telecalling-agent.jpg';
 import cloudtrailImage from '../assets/images/cloudtrail-cloudwatch.jpg';
+import chatbotImage from '../assets/images/modular-chatbot.jpg';
 import mock08 from '../assets/images/mock08.png';
 import mock06 from '../assets/images/mock06.png';
-import mock05 from '../assets/images/mock05.png';
 import '../assets/styles/Project.scss';
 
 function Project() {
@@ -50,9 +50,13 @@ function Project() {
                 <p>Built end-to-end ML pipelines covering data preprocessing, feature engineering, and evaluation comparing Linear Regression, KNN, and Naive Bayes, visualized with Matplotlib metrics.</p>
             </div>
             <div className="project">
-                <img src={mock05} className="zoom" alt="Modular Python API Chatbot" width="100%"/>
-                <h2>Modular Python Chatbot & API Integration</h2>
-                <p>Designed and developed a modular Python chatbot with external REST API integrations; supported backend testing, debugging, user-input validation workflows, and Git-based version control.</p>
+                <a href="https://www.revechat.com/blog/chatbot-best-practices/" target="_blank" rel="noreferrer">
+                    <img src={chatbotImage} className="zoom" alt="Modular Python Chatbot & API Integration" width="100%"/>
+                </a>
+                <a href="https://www.revechat.com/blog/chatbot-best-practices/" target="_blank" rel="noreferrer">
+                    <h2>Modular Python Chatbot & API Integration</h2>
+                </a>
+                <p>Designed and developed an extensible modular Python chatbot following conversational AI best practices. Implemented external REST API integrations, structured multi-turn dialogue management, robust input validation, and automated response routing.</p>
             </div>
         </div>
     </div>
