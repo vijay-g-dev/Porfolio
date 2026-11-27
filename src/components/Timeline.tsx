@@ -1,65 +1,70 @@
 import React from "react";
-import '@fortawesome/free-regular-svg-icons'
+import '@fortawesome/free-regular-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faBriefcase } from '@fortawesome/free-solid-svg-icons';
+import { faBriefcase, faGraduationCap, faCertificate } from '@fortawesome/free-solid-svg-icons';
 import { VerticalTimeline, VerticalTimelineElement }  from 'react-vertical-timeline-component';
 import 'react-vertical-timeline-component/style.min.css';
-import '../assets/styles/Timeline.scss'
+import '../assets/styles/Timeline.scss';
 
 function Timeline() {
   return (
     <div id="history">
       <div className="items-container">
-        <h1>Career History</h1>
+        <h1>Career & Education</h1>
         <VerticalTimeline>
           <VerticalTimelineElement
             className="vertical-timeline-element--work"
             contentStyle={{ background: 'white', color: 'rgb(39, 40, 34)' }}
-            contentArrowStyle={{ borderRight: '7px solid  white' }}
-            date="2022 - present"
-            iconStyle={{ background: '#5000ca', color: 'rgb(39, 40, 34)' }}
+            contentArrowStyle={{ borderRight: '7px solid white' }}
+            date="Apr 2026 - Nov 2026"
+            iconStyle={{ background: '#5000ca', color: '#fff' }}
             icon={<FontAwesomeIcon icon={faBriefcase} />}
           >
-            <h3 className="vertical-timeline-element-title">Technology Consultant</h3>
-            <h4 className="vertical-timeline-element-subtitle">Dallas, TX</h4>
+            <h3 className="vertical-timeline-element-title">AI Developer Trainee</h3>
+            <h4 className="vertical-timeline-element-subtitle">Adople AI Ventures, Salem</h4>
             <p>
-              Full-stack Web Development, GenAI/LLM, Project Management, Business Development
+              Developed and integrated AI-powered backend services and automation workflows using Python, FastAPI, REST APIs, and PostgreSQL. Built GTM multi-channel outreach platforms (Apollo.io, Twilio, SalesRobot), real-time RAG telecalling agents with WebSockets, and enterprise ERP chatbots.
             </p>
           </VerticalTimelineElement>
+
           <VerticalTimelineElement
             className="vertical-timeline-element--work"
-            date="2020 - 2022"
-            iconStyle={{ background: '#5000ca', color: 'rgb(39, 40, 34)' }}
+            date="Feb 2026"
+            iconStyle={{ background: '#5000ca', color: '#fff' }}
             icon={<FontAwesomeIcon icon={faBriefcase} />}
           >
-            <h3 className="vertical-timeline-element-title">Full Stack Engineer</h3>
-            <h4 className="vertical-timeline-element-subtitle">Laie, HI</h4>
+            <h3 className="vertical-timeline-element-title">Python Intern</h3>
+            <h4 className="vertical-timeline-element-subtitle">Livewire, Salem</h4>
             <p>
-              Frontend Development, Backend Development, User Experience, Team Leading
+              Designed and developed a modular Python chatbot with external API integration; supported backend testing, debugging, user-input workflows, and Git-based version control.
             </p>
           </VerticalTimelineElement>
+
           <VerticalTimelineElement
             className="vertical-timeline-element--work"
-            date="2021 - 2021"
-            iconStyle={{ background: '#5000ca', color: 'rgb(39, 40, 34)' }}
-            icon={<FontAwesomeIcon icon={faBriefcase} />}
+            date="2022 - 2025"
+            iconStyle={{ background: '#5000ca', color: '#fff' }}
+            icon={<FontAwesomeIcon icon={faGraduationCap} />}
           >
-            <h3 className="vertical-timeline-element-title">Staff Engineer Intern</h3>
-            <h4 className="vertical-timeline-element-subtitle">Laie, HI</h4>
+            <h3 className="vertical-timeline-element-title">B.Sc. Computer Science</h3>
+            <h4 className="vertical-timeline-element-subtitle">Govt Arts & Science College, Edappadi (Periyar University)</h4>
             <p>
-              Full-stack Development, API Development, User Experience
+              Graduated with CGPA: 6.54. Comprehensive coursework in Computer Science, software development, algorithms, relational databases, and data structures.
             </p>
           </VerticalTimelineElement>
+
           <VerticalTimelineElement
             className="vertical-timeline-element--work"
-            date="2020 - 2020"
-            iconStyle={{ background: '#5000ca', color: 'rgb(39, 40, 34)' }}
-            icon={<FontAwesomeIcon icon={faBriefcase} />}
+            date="Certifications"
+            iconStyle={{ background: '#5000ca', color: '#fff' }}
+            icon={<FontAwesomeIcon icon={faCertificate} />}
           >
-            <h3 className="vertical-timeline-element-title">Data Analyst Intern</h3>
-            <h4 className="vertical-timeline-element-subtitle">Tokyo, Japan</h4>
+            <h3 className="vertical-timeline-element-title">Professional Certifications</h3>
+            <h4 className="vertical-timeline-element-subtitle">AWS & Data Science</h4>
             <p>
-              Automation, Data Governance, Statistical Analysis
+              • AWS Cloud Practitioner — TNSDC re/Start Program (EC2, S3, IAM, RDS)<br/>
+              • Data Science Certification — Livewire<br/>
+              • Python Programming Internship — Livewire (Hands-on API architecture)
             </p>
           </VerticalTimelineElement>
         </VerticalTimeline>

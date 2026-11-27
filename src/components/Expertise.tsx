@@ -1,44 +1,48 @@
 import React from "react";
-import '@fortawesome/free-regular-svg-icons'
+import '@fortawesome/free-regular-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faReact, faDocker, faPython } from '@fortawesome/free-brands-svg-icons';
+import { faPython, faDocker, faAws } from '@fortawesome/free-brands-svg-icons';
 import Chip from '@mui/material/Chip';
 import '../assets/styles/Expertise.scss';
 
 const labelsFirst = [
-    "React",
-    "TypeScript",
-    "JavaScript",
-    "HTML5",
-    "CSS3",
-    "SASS",
-    "Flask",
     "Python",
-    "SQL",
-    "PostgreSQL",
-    "Postman"
+    "OpenAI",
+    "Google Gemini",
+    "RAG",
+    "AI Agents",
+    "Prompt Engineering",
+    "Twilio Voice",
+    "WebSockets",
+    "Reply Classification"
 ];
 
 const labelsSecond = [
-    "Git",
-    "GitHub Actions",
+    "FastAPI",
+    "REST APIs",
+    "PostgreSQL",
+    "MySQL",
+    "SQL",
     "Docker",
-    "AWS",
-    "Azure",
-    "Linux",
-    "Snowflake",
-    "Pandas",
-    "Selenium",
+    "Linux Basics",
+    "Apollo.io",
+    "SalesRobot",
+    "Saleshandy",
+    "Tally Integration"
 ];
 
 const labelsThird = [
-    "OpenAI",
-    "Groq",
-    "LangChain",
-    "Qdrant",
-    "Hugging Face",
-    "LlamaIndex",
-    "Streamlit",
+    "AWS (EC2, ECS, S3)",
+    "AWS RDS & IAM",
+    "CloudTrail",
+    "Azure VMs",
+    "Scikit-Learn",
+    "Pandas",
+    "NumPy",
+    "Matplotlib",
+    "Linear Regression",
+    "KNN",
+    "Naive Bayes"
 ];
 
 function Expertise() {
@@ -48,9 +52,9 @@ function Expertise() {
             <h1>Expertise</h1>
             <div className="skills-grid">
                 <div className="skill">
-                    <FontAwesomeIcon icon={faReact} size="3x"/>
-                    <h3>Full Stack Web Development</h3>
-                    <p>I have built a diverse array of web applications from scratch using modern technologies such as React and Flask. I have a strong proficiency in the SDLC process and frontend + backend development.</p>
+                    <FontAwesomeIcon icon={faPython} size="3x"/>
+                    <h3>AI & Automation</h3>
+                    <p>Hands-on experience developing LLM-driven applications, RAG pipelines, autonomous AI agents, prompt engineering, and intelligent reply classification systems using OpenAI and Google Gemini.</p>
                     <div className="flex-chips">
                         <span className="chip-title">Tech stack:</span>
                         {labelsFirst.map((label, index) => (
@@ -61,8 +65,8 @@ function Expertise() {
 
                 <div className="skill">
                     <FontAwesomeIcon icon={faDocker} size="3x"/>
-                    <h3>DevOps & Automation</h3>
-                    <p>Once the application is built, I help clients set up DevOps testing, CI/CD pipelines, and deployment automation to support the successful Go-Live.</p>
+                    <h3>Backend & Databases</h3>
+                    <p>Experienced in designing production-ready RESTful APIs with FastAPI, relational databases (PostgreSQL, MySQL), ERP business systems, CRM workflows, and multi-channel outreach automation.</p>
                     <div className="flex-chips">
                         <span className="chip-title">Tech stack:</span>
                         {labelsSecond.map((label, index) => (
@@ -72,9 +76,9 @@ function Expertise() {
                 </div>
 
                 <div className="skill">
-                    <FontAwesomeIcon icon={faPython} size="3x"/>
-                    <h3>GenAI & LLM</h3>
-                    <p>Stay relevant in the market by leveraging the latest AI models in your projects. I have professional experience building enterprise grade GenAI-enabled solutions to empower intelligent decision making.</p>
+                    <FontAwesomeIcon icon={faAws} size="3x"/>
+                    <h3>Cloud & Machine Learning</h3>
+                    <p>Proficient in configuring and managing cloud infrastructure on AWS (EC2, S3, IAM, CloudTrail) and Azure Virtual Machines, coupled with data science pipelines using Scikit-Learn, Pandas, and NumPy.</p>
                     <div className="flex-chips">
                         <span className="chip-title">Tech stack:</span>
                         {labelsThird.map((label, index) => (
