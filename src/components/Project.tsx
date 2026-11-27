@@ -1,5 +1,5 @@
 import React from "react";
-import mock10 from '../assets/images/mock10.png';
+import gtmImage from '../assets/images/gtm-execution.jpg';
 import mock09 from '../assets/images/mock09.png';
 import mock08 from '../assets/images/mock08.png';
 import mock07 from '../assets/images/mock07.png';
@@ -13,9 +13,13 @@ function Project() {
         <h1>Featured Projects</h1>
         <div className="projects-grid">
             <div className="project">
-                <img src={mock10} className="zoom" alt="GTM Outreach Automation & CRM" width="100%"/>
-                <h2>GTM Outreach Automation & In-App CRM</h2>
-                <p>Developed an AI-powered Go-To-Market application integrating Apollo.io, SalesRobot, Saleshandy, and Twilio for multi-channel outreach workflows across Email, LinkedIn, SMS, and WhatsApp. Features AI-assisted reply handling and automated follow-ups.</p>
+                <a href="https://www.tapistro.com/blog/gtm-execution-build-ship-act" target="_blank" rel="noreferrer">
+                    <img src={gtmImage} className="zoom" alt="GTM Execution: Build, Ship & Act" width="100%"/>
+                </a>
+                <a href="https://www.tapistro.com/blog/gtm-execution-build-ship-act" target="_blank" rel="noreferrer">
+                    <h2>GTM Execution: Build, Ship & Act</h2>
+                </a>
+                <p>Architected an AI-powered Go-To-Market execution platform integrating Apollo.io, SalesRobot, Saleshandy, and Twilio across Email, LinkedIn, SMS, and WhatsApp. Unites account data enrichment (Build), real-time buyer signals (Ship), and autonomous AI-assisted multi-channel outreach with living in-app CRM records (Act).</p>
             </div>
             <div className="project">
                 <img src={mock09} className="zoom" alt="RAG-Based AI Telecalling Agent" width="100%"/>
