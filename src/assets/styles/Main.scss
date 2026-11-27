@@ -52,8 +52,12 @@
 .about-section .image-wrapper {
     z-index: 2;
     img {
-        width: 150px;
+        width: 175px;
+        height: 175px;
+        object-fit: cover;
         border-radius: 50%;
+        border: 3px solid #5000ca;
+        box-shadow: 0 4px 20px rgba(80, 0, 202, 0.4);
     }
 }
 

@@ -3,6 +3,7 @@ import LinkedInIcon from '@mui/icons-material/LinkedIn';
 import EmailIcon from '@mui/icons-material/Email';
 import LocationOnIcon from '@mui/icons-material/LocationOn';
 import PhoneIcon from '@mui/icons-material/Phone';
+import profileImg from '../assets/images/vijay-profile.jpg';
 import '../assets/styles/Main.scss';
 
 function Main() {
@@ -11,7 +12,7 @@ function Main() {
     <div className="container">
       <div className="about-section">
         <div className="image-wrapper">
-          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80" alt="Vijay G" />
+          <img src={profileImg} alt="Vijay G" />
         </div>
         <div className="content">
           <div className="social_icons">
