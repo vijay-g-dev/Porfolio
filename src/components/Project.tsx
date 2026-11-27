@@ -1,6 +1,6 @@
 import React from "react";
 import gtmImage from '../assets/images/gtm-execution.jpg';
-import mock09 from '../assets/images/mock09.png';
+import telecallingImage from '../assets/images/telecalling-agent.jpg';
 import mock08 from '../assets/images/mock08.png';
 import mock07 from '../assets/images/mock07.png';
 import mock06 from '../assets/images/mock06.png';
@@ -22,9 +22,13 @@ function Project() {
                 <p>Architected an AI-powered Go-To-Market execution platform integrating Apollo.io, SalesRobot, Saleshandy, and Twilio across Email, LinkedIn, SMS, and WhatsApp. Unites account data enrichment (Build), real-time buyer signals (Ship), and autonomous AI-assisted multi-channel outreach with living in-app CRM records (Act).</p>
             </div>
             <div className="project">
-                <img src={mock09} className="zoom" alt="RAG-Based AI Telecalling Agent" width="100%"/>
-                <h2>RAG-Based AI Telecalling Agent</h2>
-                <p>Built a real-time AI telecalling agent using Twilio voice integration and WebSocket-based communication, incorporating Retrieval-Augmented Generation (RAG) to ground live voice responses dynamically in a knowledge base during calls.</p>
+                <a href="https://www.commure.com/blog/how-ai-agents-are-transforming-the-healthcare-call-center" target="_blank" rel="noreferrer">
+                    <img src={telecallingImage} className="zoom" alt="RAG-Based AI Telecalling Agent" width="100%"/>
+                </a>
+                <a href="https://www.commure.com/blog/how-ai-agents-are-transforming-the-healthcare-call-center" target="_blank" rel="noreferrer">
+                    <h2>RAG-Based AI Telecalling Agent</h2>
+                </a>
+                <p>Engineered an intelligent real-time voice telecalling agent leveraging Twilio Voice APIs and low-latency bi-directional WebSockets. Integrates Retrieval-Augmented Generation (RAG) to dynamically fetch verified knowledge base documentation, grounding live conversational responses with secure context retrieval during live calls.</p>
             </div>
             <div className="project">
                 <img src={mock08} className="zoom" alt="Enterprise ERP & Chatbot" width="100%"/>
