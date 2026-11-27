@@ -20,7 +20,7 @@ function Contact() {
   const [messageError, setMessageError] = useState<boolean>(false);
   const [submitted, setSubmitted] = useState<boolean>(false);
 
-  const handleSubmit = (e: any) => {
+  const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
 
     const isNameEmpty = name.trim() === '';
@@ -46,18 +46,18 @@ function Contact() {
           <h1>Contact Me</h1>
           <p>Looking for an AI Developer, Python Backend Engineer, or workflow automation expert? Let's connect!</p>
 
-          <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '24px', margin: '20px 0 35px 0' }}>
-            <a href="mailto:vijay22rago22@gmail.com" style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#a0a0ff', textDecoration: 'none', fontSize: '1.05rem' }}>
-              <EmailIcon fontSize="small"/> vijay22rago22@gmail.com
+          <div className="contact-info-pills">
+            <a href="mailto:vijay22rago22@gmail.com" className="info-pill" title="Send Email">
+              <EmailIcon /> vijay22rago22@gmail.com
             </a>
-            <a href="tel:+919025413325" style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#a0a0ff', textDecoration: 'none', fontSize: '1.05rem' }}>
-              <PhoneIcon fontSize="small"/> +91-9025413325
+            <a href="tel:+919025413325" className="info-pill" title="Call">
+              <PhoneIcon /> +91-9025413325
             </a>
-            <a href="https://www.linkedin.com/in/vijayg-dev" target="_blank" rel="noreferrer" style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#a0a0ff', textDecoration: 'none', fontSize: '1.05rem' }}>
-              <LinkedInIcon fontSize="small"/> linkedin.com/in/vijayg-dev
+            <a href="https://www.linkedin.com/in/vijayg-dev" target="_blank" rel="noreferrer" className="info-pill" title="LinkedIn Profile">
+              <LinkedInIcon /> linkedin.com/in/vijayg-dev
             </a>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#bbb', fontSize: '1.05rem' }}>
-              <LocationOnIcon fontSize="small"/> Salem, Tamil Nadu
+            <div className="info-pill">
+              <LocationOnIcon /> Salem, Tamil Nadu, India
             </div>
           </div>
 
@@ -65,15 +65,16 @@ function Contact() {
             component="form"
             noValidate
             autoComplete="off"
-            className='contact-form'
+            className="contact-form"
             onSubmit={handleSubmit}
           >
-            <div className='form-flex'>
+            <div className="form-flex">
               <TextField
                 required
-                id="outlined-required-name"
+                id="contact-name"
                 label="Your Name"
-                placeholder="What's your name?"
+                placeholder="e.g. John Doe"
+                InputLabelProps={{ shrink: true }}
                 value={name}
                 onChange={(e) => {
                   setName(e.target.value);
@@ -84,25 +85,27 @@ function Contact() {
               />
               <TextField
                 required
-                id="outlined-required-email"
+                id="contact-email"
                 label="Email / Phone"
-                placeholder="How can I reach you?"
+                placeholder="e.g. john@example.com or +91..."
+                InputLabelProps={{ shrink: true }}
                 value={email}
                 onChange={(e) => {
                   setEmail(e.target.value);
                   if (emailError) setEmailError(false);
                 }}
                 error={emailError}
-                helperText={emailError ? "Please enter your email or phone number" : ""}
+                helperText={emailError ? "Please enter your email or phone" : ""}
               />
             </div>
             <TextField
               required
-              id="outlined-multiline-static"
+              id="contact-message"
               label="Message"
-              placeholder="Send me any inquiries, project details, or interview requests"
+              placeholder="Hi Vijay, I'd like to talk about an AI / Backend project..."
+              InputLabelProps={{ shrink: true }}
               multiline
-              rows={6}
+              rows={5}
               className="body-form"
               value={message}
               onChange={(e) => {
@@ -112,11 +115,21 @@ function Contact() {
               error={messageError}
               helperText={messageError ? "Please enter your message" : ""}
             />
-            <Button variant="contained" endIcon={<SendIcon />} onClick={handleSubmit}>
-              Send Message
-            </Button>
+            <div className="submit-btn-wrapper">
+              <Button
+                type="submit"
+                variant="contained"
+                className="submit-btn"
+                endIcon={<SendIcon />}
+                onClick={handleSubmit}
+              >
+                Send Message
+              </Button>
+            </div>
             {submitted && (
-              <p style={{ color: '#4caf50', marginTop: '15px' }}>Opening email client to send your message to Vijay G!</p>
+              <div className="submission-success">
+                ✓ Opening your email client to send the pre-filled inquiry directly to Vijay G!
+              </div>
             )}
           </Box>
         </div>
