@@ -18,7 +18,7 @@ function Timeline() {
             contentArrowStyle={{ borderRight: '7px solid white' }}
             date="Apr 2026 - Nov 2026"
             iconStyle={{ background: '#5000ca', color: '#fff' }}
-            icon={<FontAwesomeIcon icon={faBriefcase} />}
+            icon={<FontAwesomeIcon icon={faBriefcase as any} />}
           >
             <h3 className="vertical-timeline-element-title">AI Developer Trainee</h3>
             <h4 className="vertical-timeline-element-subtitle">Adople AI Ventures, Salem</h4>
@@ -31,7 +31,7 @@ function Timeline() {
             className="vertical-timeline-element--work"
             date="Feb 2026"
             iconStyle={{ background: '#5000ca', color: '#fff' }}
-            icon={<FontAwesomeIcon icon={faBriefcase} />}
+            icon={<FontAwesomeIcon icon={faBriefcase as any} />}
           >
             <h3 className="vertical-timeline-element-title">Python Intern</h3>
             <h4 className="vertical-timeline-element-subtitle">Livewire, Salem</h4>
@@ -44,7 +44,7 @@ function Timeline() {
             className="vertical-timeline-element--work"
             date="2022 - 2025"
             iconStyle={{ background: '#5000ca', color: '#fff' }}
-            icon={<FontAwesomeIcon icon={faGraduationCap} />}
+            icon={<FontAwesomeIcon icon={faGraduationCap as any} />}
           >
             <h3 className="vertical-timeline-element-title">B.Sc. Computer Science</h3>
             <h4 className="vertical-timeline-element-subtitle">Govt Arts & Science College, Edappadi (Periyar University)</h4>
@@ -57,7 +57,7 @@ function Timeline() {
             className="vertical-timeline-element--work"
             date="Certifications"
             iconStyle={{ background: '#5000ca', color: '#fff' }}
-            icon={<FontAwesomeIcon icon={faCertificate} />}
+            icon={<FontAwesomeIcon icon={faCertificate as any} />}
           >
             <h3 className="vertical-timeline-element-title">Professional Certifications</h3>
             <h4 className="vertical-timeline-element-subtitle">AWS & Data Science</h4>
