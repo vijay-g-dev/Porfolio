@@ -2,8 +2,8 @@ import React from "react";
 import gtmImage from '../assets/images/gtm-execution.jpg';
 import telecallingImage from '../assets/images/telecalling-agent.jpg';
 import cloudtrailImage from '../assets/images/cloudtrail-cloudwatch.jpg';
+import erpImage from '../assets/images/erp-dashboard.png';
 import chatbotImage from '../assets/images/modular-chatbot.jpg';
-import mock08 from '../assets/images/mock08.png';
 import mock06 from '../assets/images/mock06.png';
 import '../assets/styles/Project.scss';
 
@@ -40,9 +40,13 @@ function Project() {
                 <p>Configured continuous streaming of AWS CloudTrail audit logs directly into Amazon CloudWatch Logs. Built custom metric filters, CloudWatch alarms, and interactive real-time dashboard visualizations to analyze top API calls, unauthorized access attempts, and critical IAM activity without external scripts.</p>
             </div>
             <div className="project">
-                <img src={mock08} className="zoom" alt="Enterprise ERP & Chatbot" width="100%"/>
-                <h2>Enterprise ERP & Business-Data Chatbot</h2>
-                <p>Contributed to an ERP-style application covering order management, inventory, product catalogs, dispatch/delivery, and payments with Tally integration. Implemented a natural-language chatbot that retrieves live application data.</p>
+                <a href="https://www.digipixmedia.in/services/erp" target="_blank" rel="noreferrer">
+                    <img src={erpImage} className="zoom" alt="Enterprise ERP & Business-Data Chatbot" width="100%"/>
+                </a>
+                <a href="https://www.digipixmedia.in/services/erp" target="_blank" rel="noreferrer">
+                    <h2>Enterprise ERP Application & Business-Data Chatbot</h2>
+                </a>
+                <p>Engineered enterprise-grade ERP modules for order management, inventory control, product catalogs, dispatch/delivery tracking, and accounting data integration. Built an AI chatbot interface allowing users to query live operational data using natural language.</p>
             </div>
             <div className="project">
                 <img src={mock06} className="zoom" alt="Machine Learning Pipelines" width="100%"/>
